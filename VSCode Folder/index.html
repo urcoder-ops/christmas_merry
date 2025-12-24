@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christmas Card</title>
+  <link rel="stylesheet" href="christmas.css">
+</head>
+<body>
+  <div class="card">
+    <h1>🎄 Merry Christmas 🎄</h1>
+    <p>Dear Mama and Papa, this Christmas I want to thank you for the endless love, warmth, and guidance you’ve given me throughout the years. You are the heart of our family, and I’m so grateful for every moment we share together. 
+        May this holiday season bring you the same joy and peace that you’ve always given me, and may our home continue to be filled with laughter, love, and the magic of Christmas.</p>
+    <button onclick="openPopup()">Open Family Surprise 🎁</button>
+  </div>
+
+  <!-- Popup Modal -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup()">&times;</span>
+      <h2>✨ Our Family Moments ✨</h2>
+      <div class="gallery">
+        <img src="familyphoto1.jpg" alt="Family Photo 1">
+        <img src="familyphoto2.jpg" alt="Family Photo 2">
+        <img src="familyphoto3.jpg" alt="Family Photo 3">
+      </div>
+    </div>
+  </div>
+
+  <script src="christmas.js"></script>
+</body>
+</html>
